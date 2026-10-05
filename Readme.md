@@ -1,8 +1,5 @@
 # ⚡ HapticPulse
-
-> **The Tactile Anchor for Neurodivergent Deep Work.**
-
-`HapticPulse` is a minimalist productivity tool designed for individuals with ADHD and executive dysfunction.
+`HapticPulse` is a tool designed for individuals with ADHD and executive dysfunction.
 
 Since not everyone has access to specialized devices or watches that bring this functionality, I experimented with other means to achieve this. This solution leverages the haptic hardware of a PlayStation 4 (DualShock 4) controller to provide non-intrusive "Focus Check-ins" through vibration. My reasoning was that probably many people have some sort of Gamecontroller at home lying around.
 
@@ -29,8 +26,8 @@ Sudden auditory alarms can be jarring, triggering a startle response that shatte
 ### 🔬 Research & References
 
 - **Barkley, R. A. (1997):** _ADHD and the Nature of Self-Control._ (Focus on the necessity of externalizing time).
-- **Haptic Prompts:** Studies on wearable technology have shown that automated haptic reminders can significantly increase "on-task behavior" in individuals with ADHD. [See related research on NCBI](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6400613/).
-
+- **Lindsay E Ayearst, Richard Brancaccio, Margaret Danielle Weiss (2023):** _An Open-Label Study of a Wearable Device Targeting ADHD, Executive Function, and Academic Performance_ https://pmc.ncbi.nlm.nih.gov/articles/PMC10741604/
+- **Mara-Simina Olinic, Roland Stretea, Cristian Cherecheș (2025)** _Wearables in ADHD: Monitoring and Intervention—Where Are We Now?_ https://pmc.ncbi.nlm.nih.gov/articles/PMC12468562/
 ---
 
 ## ✨ Features
